@@ -33,7 +33,7 @@ while True:
     except:
         i += 1
 
-"""
+
 #起動済みのChromeに接続
 options = webdriver.ChromeOptions()
 options.add_experimental_option("debuggerAddress", "127.0.0.1:9222")
@@ -134,7 +134,7 @@ df.duplicated()
 sindf = df.drop_duplicates()
 sindf
 # CSVで保存
-sindf.to_csv(followers_t, index=False, encoding='utf-8-sig')"""
+sindf.to_csv(followers_t, index=False, encoding='utf-8-sig')
 
 #今日基準で比較
 y_list = [following_y, followers_y]
